@@ -1,0 +1,15 @@
+# build outputs
+build/
+*.o
+*.elf
+*.map
+# prebuilt files live only in release/
+*.bin
+!release/*.bin
+# Python
+__pycache__/
+*.pyc
+.venv/
+# local recordings and build settings
+records/
+local.mk
